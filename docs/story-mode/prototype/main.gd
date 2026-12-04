@@ -20,7 +20,7 @@ func render() -> void:
         make_button("Iniciar modo historia", flow.start)
         return
     if flow.phase == Flow.Phase.COMING_SOON:
-        preview("coming-soon.webp", "¡Más etapas próximamente!")
+        preview("FinDeLasEtapas.jpeg", "¡Más etapas próximamente!")
         make_button("Volver al menú", flow.exit_to_menu)
         return
     var info: Dictionary = flow.stage()
@@ -32,13 +32,13 @@ func render() -> void:
     if flow.paused:
         label_text("PAUSA", 38)
         return
-    var prefix = "stage-" + str(info["id"])
+    var prefix = "Etapa%dDelModoHistoria_" % (flow.stage_index + 1)
     match flow.phase:
         Flow.Phase.NARRATIVE:
-            preview(prefix + "-narrative.webp", str(info["narrative"]))
+            preview(prefix + "Parrafo.jpeg", str(info["narrative"]))
             make_button("Continuar", flow.begin_stage)
         Flow.Phase.PLAY:
-            preview(prefix + "-gameplay.webp", "Simulación de objetivos — sin personajes controlables.")
+            preview(prefix + "Juego.jpeg", "Simulación de objetivos — sin personajes controlables.")
             label_text("%s (%d/%d) | %s: %s" % [info["combat"], flow.defeated, info["target"], info["destination"], "Sí" if flow.destination_reached else "No"], 18)
             var controls = HBoxContainer.new()
             layout.add_child(controls)
@@ -49,7 +49,7 @@ func render() -> void:
             var finish = make_button("Evaluar etapa (%d/2 objetivos)" % flow.completed_objectives(), flow.finish_stage)
             finish.disabled = not flow.can_finish()
         Flow.Phase.RESULTS:
-            preview(prefix + "-results.webp", "¡Etapa completada!")
+            preview(prefix + "FinDeLaEtapa.jpeg", "¡Etapa completada!")
             label_text("Resultado simulado: %d/3 estrellas | %d/2 objetivos" % [flow.stars, flow.completed_objectives()], 18)
             label_text("Recompensa de diseño máxima: %d monedas y %d gemas (sin inventario conectado)." % [info["coins"], info["gems"]], 18)
             var actions = HBoxContainer.new()

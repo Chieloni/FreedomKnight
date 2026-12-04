@@ -2,6 +2,8 @@
 
 **Status: visual design and standalone implementation foundation. Full gameplay integration is pending.**
 
+[Stage 1-1](#stage-1-1--reconocimiento) · [Stage 1-2](#stage-1-2--camino-al-campamento) · [Stage 1-3](#stage-1-3--el-centro-del-campamento) · [Stage 1-4](#stage-1-4--la-ruta-de-escape) · [Temporary ending](#temporary-ending) · [Prototype](#prototype)
+
 ## Objective and process
 
 The first phase defines the narrative of the Kingdom of Harmony and divides the opening chapter into four stages. Each stage was planned with three visual mockups: narrative, gameplay and completion. The design establishes a medieval aesthetic with parchment and purple banners, mobile controls, health, objectives, stars and rewards. A final temporary screen indicates future expansion.
@@ -16,7 +18,17 @@ The first phase defines the narrative of the Kingdom of Harmony and divides the 
 
 **Completion concept:** three-star maximum, retry/continue, maximum planned reward of 50 coins and 1 gem.
 
-Visual references prepared separately: `prototype/assets/stage-1-1-narrative.webp`, `prototype/assets/stage-1-1-gameplay.webp`, `prototype/assets/stage-1-1-results.webp`.
+### Narrative screen
+
+![Stage 1-1 — Narrative screen](prototype/assets/Etapa1DelModoHistoria_Parrafo.jpeg)
+
+### Gameplay concept
+
+![Stage 1-1 — Gameplay concept](prototype/assets/Etapa1DelModoHistoria_Juego.jpeg)
+
+### Completion screen
+
+![Stage 1-1 — Completion screen](prototype/assets/Etapa1DelModoHistoria_FinDeLaEtapa.jpeg)
 
 ## Stage 1-2 — Camino al Campamento
 
@@ -28,7 +40,17 @@ Visual references prepared separately: `prototype/assets/stage-1-1-narrative.web
 
 **Completion concept:** three-star maximum, retry/continue, maximum planned reward of 75 coins and 2 gems.
 
-Visual references prepared separately: `prototype/assets/stage-1-2-narrative.webp`, `prototype/assets/stage-1-2-gameplay.webp`, `prototype/assets/stage-1-2-results.webp`.
+### Narrative screen
+
+![Stage 1-2 — Narrative screen](prototype/assets/Etapa2DelModoHistoria_Parrafo.jpeg)
+
+### Gameplay concept
+
+![Stage 1-2 — Gameplay concept](prototype/assets/Etapa2DelModoHistoria_Juego.jpeg)
+
+### Completion screen
+
+![Stage 1-2 — Completion screen](prototype/assets/Etapa2DelModoHistoria_FinDeLaEtapa.jpeg)
 
 ## Stage 1-3 — El Centro del Campamento
 
@@ -40,7 +62,17 @@ Visual references prepared separately: `prototype/assets/stage-1-2-narrative.web
 
 **Completion concept:** three-star maximum, retry/continue, maximum planned reward of 100 coins and 3 gems.
 
-Visual references prepared separately: `prototype/assets/stage-1-3-narrative.webp`, `prototype/assets/stage-1-3-gameplay.webp`, `prototype/assets/stage-1-3-results.webp`.
+### Narrative screen
+
+![Stage 1-3 — Narrative screen](prototype/assets/Etapa3DelModoHistoria_Parrafo.jpeg)
+
+### Gameplay concept
+
+![Stage 1-3 — Gameplay concept](prototype/assets/Etapa3DelModoHistoria_Juego.jpeg)
+
+### Completion screen
+
+![Stage 1-3 — Completion screen](prototype/assets/Etapa3DelModoHistoria_FinDeLaEtapa.jpeg)
 
 ## Stage 1-4 — La Ruta de Escape
 
@@ -52,11 +84,23 @@ Visual references prepared separately: `prototype/assets/stage-1-3-narrative.web
 
 **Completion concept:** three-star maximum, retry/continue, maximum planned reward of 150 coins and 5 gems.
 
-Visual references prepared separately: `prototype/assets/stage-1-4-narrative.webp`, `prototype/assets/stage-1-4-gameplay.webp`, `prototype/assets/stage-1-4-results.webp`.
+### Narrative screen
+
+![Stage 1-4 — Narrative screen](prototype/assets/Etapa4DelModoHistoria_Parrafo.jpeg)
+
+### Gameplay concept
+
+![Stage 1-4 — Gameplay concept](prototype/assets/Etapa4DelModoHistoria_Juego.jpeg)
+
+### Completion screen
+
+![Stage 1-4 — Completion screen](prototype/assets/Etapa4DelModoHistoria_FinDeLaEtapa.jpeg)
 
 ## Temporary ending
 
-The chapter ends after Stage 1-4 with “¡Más etapas próximamente!”. The planned visual reference is `prototype/assets/coming-soon.webp`.
+The chapter ends after Stage 1-4 with “¡Más etapas próximamente!”. The fifth stage is a future expansion, not part of the current prototype.
+
+![Temporary ending — More stages coming soon](prototype/assets/FinDeLasEtapas.jpeg)
 
 ## Progression foundation
 
@@ -69,7 +113,7 @@ Narrative → simulated gameplay → results → next narrative → temporary en
 
 ## Prototype
 
-Open `prototype/project.godot` independently in Godot 4 and press F5. It provides controls for simulated combat and destination events. It does not modify the existing game. The 13 mockup files are prepared in the separate delivery package, but are not included in this commit; the prototype displays a text fallback if they are absent. Copy the supplied WebP assets into `prototype/assets/` to enable previews. Source has not been run in Godot in this environment.
+Open `prototype/project.godot` independently in Godot 4 and press F5. It provides controls for simulated combat and destination events. It does not modify the existing game. All 13 visual mockups are included in `prototype/assets/` as JPEG files. The prototype uses these references to preview each phase, with text fallbacks if any image is missing. The artwork depicts intended gameplay, not captured gameplay. Source has not been run in Godot in this environment.
 
 ## Next steps
 
