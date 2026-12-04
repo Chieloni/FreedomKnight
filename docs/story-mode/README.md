@@ -1,6 +1,6 @@
 # Freedom Knight — Story Mode: Phase 1
 
-**Status: visual design and standalone implementation foundation. Full gameplay integration is pending.**
+**Status: visual design and standalone playable prototype. Integration with the main game and runtime verification remain pending.**
 
 [Stage 1-1](#stage-1-1--reconocimiento) · [Stage 1-2](#stage-1-2--camino-al-campamento) · [Stage 1-3](#stage-1-3--el-centro-del-campamento) · [Stage 1-4](#stage-1-4--la-ruta-de-escape) · [Temporary ending](#temporary-ending) · [Prototype](#prototype)
 
@@ -104,17 +104,16 @@ The chapter ends after Stage 1-4 with “¡Más etapas próximamente!”. The fi
 
 ## Progression foundation
 
-Narrative → simulated gameplay → results → next narrative → temporary ending.
+Narrative → real-time prototype combat → results → next narrative → temporary ending.
 
-- At least one of two objectives (50%) must be complete to advance.
-- Proposed grading: one star for one completed objective; two if the destination is complete with partial combat progress; three for both objectives.
-- Pause/resume and exit are available in the narrative, simulation and results; retry resets objective counters.
-- Rewards are design targets only; no currency is granted, and progress is not persisted.
+- The player moves, attacks nearby enemies and blocks attacks while guard energy remains.
+- Enemy defeat and approaching the exit are actual game events. Complete at least one of the two objectives to finish; reaching the exit with partial combat progress earns two stars, both objectives earn three. Stage 1-3 counts only the commander.
+- Pause/resume, retry, defeat and stage progression are handled in the prototype. Rewards are calculated for display only; no inventory or persistence is connected.
 
-## Prototype
+## Playable prototype (work in progress)
 
-Open `prototype/project.godot` independently in Godot 4 and press F5. It provides controls for simulated combat and destination events. It does not modify the existing game. All 13 visual mockups are included in `prototype/assets/` as JPEG files. The prototype uses these references to preview each phase, with text fallbacks if any image is missing. The artwork depicts intended gameplay, not captured gameplay. Source has not been run in Godot in this environment.
+Open `prototype/project.godot` independently in Godot 4 and press F5. Use WASD or arrow keys to move, Space to attack, hold Shift to defend, E to interact/finish, and Escape to pause. On a touch display use the joystick and attack, defense and action buttons. The narrative uses the supplied mockups; gameplay is drawn separately using existing Freedom Knight sprite sheets and new arena layouts. Results and stars are calculated from gameplay rather than a fixed image. This source has not been executed in Godot in the delivery environment; Android testing and integration remain pending.
 
 ## Next steps
 
-Connect the existing story menu, real enemy defeat signals and destination areas; build actual maps, interactive mobile controls, health and game-over handling; add inventory, reward protection, saved progress and Android testing. No updated APK is included.
+Verify runtime and touch controls, refine maps and enemy animations, integrate with the original story menu and existing player/enemy scenes, add inventory, saved progress and Android testing. No updated APK is included.
